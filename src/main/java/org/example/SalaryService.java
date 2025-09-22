@@ -5,7 +5,7 @@ import java.util.ArrayList;
 public class SalaryService {
 
     public void salaryService() {
-        ArrayList<Integer> salaries = new ArrayList<>();
+         ArrayList<Integer> salaries = new ArrayList<>();
         salaries.add(500);
         salaries.add(600);
         salaries.add(700);
